@@ -35,6 +35,10 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
         body { font: 14px sans-serif; background: url('Images/login.jpg') no-repeat; background-size: 100%; }
         #box { background-color: grey; margin: auto; width: 400px; padding: 20px; margin-top: 80px; }
         .wrapper { width: 360px; padding: 20px; }
+        @media (max-width: 450px){
+            #box { width: calc(100% - 3rem); margin-top: 3rem; }
+            .wrapper { width: 100%; padding: 1.5rem; }
+        }
     </style>
 </head>
 <body>
@@ -59,6 +63,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
                 </div>
                 <p><a href="login.php">User Login</a></p>
             </form>
+            <p><a href="home.php" class="btn btn-secondary">Back to Home</a></p>
         </div>
     </div>
 </body>

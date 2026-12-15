@@ -15,6 +15,9 @@ if(isset($_SESSION["uname"]) && $_SESSION["password"] === true){
 <html>
 <head>
 	<title>Login</title>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body background="Images/login.jpg" style="background-repeat:no-repeat; background-size:100% ">
 
@@ -44,6 +47,12 @@ if(isset($_SESSION["uname"]) && $_SESSION["password"] === true){
 		margin: auto;
 		width: 300px;
 		padding: 20px;
+	}
+
+	@media (max-width: 450px){
+		#box{
+			width: calc(100% - 3rem);
+		}
 	}
 
 	</style>

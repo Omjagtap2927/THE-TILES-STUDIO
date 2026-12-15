@@ -27,6 +27,22 @@ html{
    overflow-x: hidden;
 }
 
+body{
+   min-width: 0;
+   width: 100%;
+}
+
+body:has(.header){
+   padding-top: 9rem;
+}
+
+img,
+video,
+canvas,
+iframe{
+   max-width: 100%;
+}
+
 html::-webkit-scrollbar{
    width: 1rem;
 }
@@ -90,13 +106,15 @@ section{
 }
 
 .header{
-   position: sticky;
-   top:0; left:0; right:0;
+   position: fixed;
+   top:0;
+   left:0;
+   right:0;
    z-index: 1000;
    background-color: var(--white);
    display: flex;
-   padding-top: 2rem;
-   padding-bottom: 2rem;
+   height: 9rem;
+   padding: 1rem 10%;
    box-shadow: var(--box-shadow);
    align-items: center;
    justify-content: space-between;
@@ -105,6 +123,12 @@ section{
 .header .logo{
    font-size: 2.5rem;
    color:var(--black);
+}
+
+.header > img{
+   width: 16rem;
+   max-height: 7rem;
+   object-fit: contain;
 }
 
 .header .navbar a{
@@ -662,8 +686,103 @@ section{
 
 @media (max-width:768px){
 
+   .header{
+      padding: 1rem 4%;
+   }
+
+   .header > img{
+      width: 13rem;
+      max-height: 5.5rem;
+   }
+
    .heading h1{
       font-size: 4rem;
+   }
+
+   .heading{
+      min-height: 18rem;
+      padding-top: 5rem;
+      padding-bottom: 5rem;
+   }
+
+   .heading-title{
+      font-size: 4rem;
+      margin-bottom: 2rem;
+   }
+
+   .home .slide{
+      min-height: 38rem;
+   }
+
+   .home .slide .content{
+      width: 100%;
+   }
+
+   .home .slide .content h3{
+      font-size: 9vw;
+   }
+
+   .home-about .content,
+   .about .content{
+      padding: 2rem;
+   }
+
+   .home-packages .box-container,
+   .packages .box-container,
+   .services .box-container,
+   .footer .box-container{
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+   }
+
+   .payment-options{
+      gap: 1.5rem;
+   }
+
+   .payment-card{
+      width: min(100%, 30rem);
+   }
+
+   .table-wrapper{
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+   }
+
+   .table-wrapper table{
+      min-width: 70rem;
+   }
+
+   .cart-section,
+   .orders-section,
+   .payment-section{
+      padding: 3rem 4%;
+   }
+
+   .cart-actions{
+      align-items: stretch;
+      flex-direction: column;
+   }
+
+   .cart-actions .btn-cart,
+   .cart-actions .btn{
+      width: 100%;
+      text-align: center;
+   }
+
+   #box{
+      width: min(40rem, calc(100% - 3rem)) !important;
+      margin: 3rem auto !important;
+   }
+
+   #box .wrapper{
+      width: 100% !important;
+      max-width: 100%;
+   }
+
+   body[background],
+   body{
+      background-size: cover !important;
+      background-position: center;
    }
 
    #menu-btn{
@@ -707,4 +826,49 @@ section{
       font-size: 3.5rem;
    }
 
+   section{
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+   }
+
+   .header{
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+   }
+
+   .header > img{
+      width: 11rem;
+   }
+
+   .home .slide{
+      min-height: 32rem;
+      padding: 1.5rem;
+   }
+
+   .home .slide .content h3{
+      font-size: 8.5vw;
+   }
+
+   .home .slide .content span{
+      font-size: 1.7rem;
+   }
+
+   .home .swiper-button-next,
+   .home .swiper-button-prev{
+      height: 5rem;
+      width: 5rem;
+   }
+
+   .home .swiper-button-prev{
+      right: 5rem;
+   }
+
+   .footer .credit{
+      font-size: 1.5rem;
+      line-height: 1.6;
+   }
+
+   .summary-bar{
+      gap: 1.2rem;
+   }
 }

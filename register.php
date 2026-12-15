@@ -99,9 +99,10 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sign Up</title>
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <style>
 	<style type="text/css">
 	
 	#text{
@@ -125,15 +126,16 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
 	#box{
 
 		background-color: grey;
-		margin: auto;
-		width: 400px;
+		margin: 3rem auto;
+		width: calc(100% - 3rem);
+		max-width: 400px;
 		padding: 20px;
 	}
 
 
 	
         body{ font: 14px sans-serif; }
-        .wrapper{ width: 360px; padding: 20px; }
+        .wrapper{ width: 100%; max-width: 360px; padding: 20px; }
     </style>
 </head>
 <body background="Images/login.jpg" style="background-repeat:no-repeat; background-size:100% ">
@@ -163,6 +165,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
             </div>
             <p>Already have an account? <a href="login.php">Login here</a>.</p>
         </form>
+        <p><a href="home.php" class="btn btn-secondary">Back to Home</a></p>
     </div>
 </div>    
 

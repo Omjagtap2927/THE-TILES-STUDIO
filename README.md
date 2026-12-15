@@ -3,6 +3,9 @@
 > A full-featured PHP & MySQL based e-commerce platform for browsing and purchasing tiles, bathroom products, kitchen products, wall tiles, floor tiles, and granites. Includes user authentication, shopping cart, checkout (Cash on Delivery & Online Payment), order management, feedback system, and an admin dashboard.
 
 **GitHub Repository:** https://github.com/Omjagtap2927/THE-TILES-STUDIO.git
+### 👥 Project Contributors
+- **[Omkar Jagtap](https://github.com/Omjagtap2927)** – Full-Stack Development, Backend Architecture & Database
+- **[Rutuja Pawar](https://github.com/rutujadpawar)** – UI/UX Design (User & Admin Interfaces)
 
 ---
 

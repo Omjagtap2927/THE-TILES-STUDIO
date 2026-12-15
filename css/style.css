@@ -126,12 +126,9 @@ section{
 }
 
 .header > img{
-   width: clamp(10rem, 15vw, 16rem);
-   max-width: 35vw;
-   height: auto;
+   width: 16rem;
    max-height: 7rem;
    object-fit: contain;
-   flex: 0 1 auto;
 }
 
 .header .navbar a{
@@ -693,6 +690,11 @@ section{
       padding: 1rem 4%;
    }
 
+   .header > img{
+      width: 13rem;
+      max-height: 5.5rem;
+   }
+
    .heading h1{
       font-size: 4rem;
    }
@@ -832,6 +834,10 @@ section{
    .header{
       padding-left: 1.5rem;
       padding-right: 1.5rem;
+   }
+
+   .header > img{
+      width: 11rem;
    }
 
    .home .slide{

@@ -6,27 +6,6 @@
 
 ---
 
-## 📸 Screenshots
-
-Below are preview screenshots of the application. Images are taken from the project's `images/` folder.
-
-### 🏠 Home Page
-![Home Page](./images/home-slide-1.jpg)
-*Home page with hero slider showcasing living room, bedroom, and bathroom tile collections.*
-
-### 🛍️ Products Page
-![Products Page](./images/product.jpg)
-*Product listing page with categories: Bathroom Products, Kitchen Products, Wall Tiles, Floor Tiles, and Granites.*
-
-### 🛒 Shopping Cart
-> 📸 **Screenshot placeholder** – Add `images/cart.jpg` after running the app locally.
-*Shopping cart page where users can review items, adjust quantities, and proceed to checkout.*
-
-### 💳 Checkout Page
-> 📸 **Screenshot placeholder** – Add `images/checkout.jpg` after running the app locally.
-*Checkout form with shipping details and payment method selection (Cash on Delivery / Online Payment).*
-
----
 
 ## 📋 Table of Contents
 
